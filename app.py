@@ -11,7 +11,7 @@ model = st.selectbox("Model", ["qwen/qwen3.8-27b", "openai/gpt-oss-20b", "openai
 key = st.secrets['GROQ_API_KEY']
 prompt = "Give 5 Frequently asked Interview Questions with Anwers for the job role " + role + " with " + difficulty + "difficulty level "
 client = Groq(api_key = key)
-if st.bottom["Generator"]:
+if st.button["Generator"]:
   response = client.chat.completions.create(
     model = mymodel,
     messages = [
