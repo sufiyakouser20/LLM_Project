@@ -40,4 +40,4 @@ elif page == "Profile":
     st.write("USN: 1SV24AI044")
     st.write("Department: AI & ML")
     st.write("Semester: 5th SEM")
-    st.write("SGPA: 8.2")
+    st.write("College: SIET")
