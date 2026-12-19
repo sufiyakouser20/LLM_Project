@@ -2,7 +2,7 @@ import streamlit as st
 from groq import Groq
 st.set_page_config(page_title = "MY_OWN_LLM" , layout = "centered")
 st.title("AI interview Assistant")
-st.caption("Launched by Thrupthi")
+st.caption("Launched by Sufiya Kouser")
 st.caption("this apllication wil give you QnA")   
 role = st.selectbox("Job role", ["Python Developer", "ML Developer", "Data Analyst", "Software Engineer", "Network Engineer"])
 difficulty = st.selectbox("Difficulty",["Beginner", "Intermediate", "Advanced"]) 
