@@ -1,6 +1,15 @@
 import streamlit as st 
 from groq import Groq
 st.set_page_config(page_title = "MY_OWN_LLM" , layout = "centered")
+st.sidebar.title("Navigation")
+page = st.sidebar.radio("Select Page", ["Application", "Profile"])
+if page == "Application":
+    elif page == "Profile":
+    st.title("My Profile")
+    st.write("Name: Sufiya Kouser")
+    st.write("USN: 1SV24AI044")
+    st.write("Department: AI & ML")
+    st.write("Semester: 5th SEM")
 st.title("AI interview Assistant")
 st.caption("Launched by Sufiya Kouser")
 st.caption("this apllication wil give you QnA")   
