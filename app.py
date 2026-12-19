@@ -39,6 +39,11 @@ elif page == "Profile":
     st.sidebar.write("- DBMS")
     st.sidebar.write("- Data Structures")
 
+    st.sidebar.subheader("Projects")
+    st.sidebar.write("1. RetinaRisk AI")
+    st.sidebar.write("2. NEXUS – RAG-Based AI Chatbot")
+    st.sidebar.write("3. ResumeAI")
+
     st.sidebar.subheader("Hobbies")
     st.sidebar.write("- Riding a bike")
     st.sidebar.write("- Reading novels")
